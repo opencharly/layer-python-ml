@@ -17,7 +17,7 @@ python-ml:
         # a CDI pod re-composed a substrate its base had already applied. The GPU boxes
         # that need it base on `podcdi.pod-cdi`, which composes `layer-cdi` → `layer-cuda`.
         candy:
-            - '@github.com/opencharly/layer-llama-cpp:v2026.272.0321'
+            - '@github.com/opencharly/layer-llama-cpp:v2026.332.1333'
         env:
             NVIDIA_PYTHON_PROJECT: "~/.pixi"
             LD_LIBRARY_PATH: "/usr/lib64:$HOME/llama.cpp"
