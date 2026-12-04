@@ -52,7 +52,7 @@ transformers, and vLLM all import and print a version.
   the `candy:` composition of `llama-cpp`, the `env:` block, the vLLM pip step,
   and the `check:` assertions) and the embedded `python-ml-skill:` skill entity.
 - `pixi.toml` / `pixi.lock` — the core ML Python environment.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
